@@ -1,0 +1,15 @@
+using NoteApp.Core.Enum;
+
+namespace NoteApp.Application.Dto
+{
+    public class NoteDto
+    {
+        public int Id { get; set; }
+        public string Title { get; set; } = string.Empty;
+        public string Content { get; set; } = string.Empty;
+        public Priority Priority { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
+    }
+}
+

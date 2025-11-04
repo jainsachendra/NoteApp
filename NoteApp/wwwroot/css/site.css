@@ -1,0 +1,68 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/* Priority-based color coding for notes */
+.note-card {
+  transition: all 0.3s ease;
+  border-left-width: 4px;
+}
+
+.note-card.priority-low {
+  border-left-color: #28a745;
+  background-color: #f0f9f4;
+}
+
+.note-card.priority-medium {
+  border-left-color: #ffc107;
+  background-color: #fffbf0;
+}
+
+.note-card.priority-high {
+  border-left-color: #dc3545;
+  background-color: #fff5f5;
+}
+
+.priority-badge {
+  font-size: 0.875rem;
+  padding: 0.35em 0.65em;
+}
+
+.priority-badge.priority-low {
+  background-color: #28a745;
+  color: white;
+}
+
+.priority-badge.priority-medium {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.priority-badge.priority-high {
+  background-color: #dc3545;
+  color: white;
+}
+
+.note-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
